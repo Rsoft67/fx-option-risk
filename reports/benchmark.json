@@ -1,10 +1,10 @@
 {
   "scenarios": 1000000,
-  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
-  "logical_cores": 16,
+  "machine": "GitHub Actions ubuntu-latest",
+  "logical_cores": 2,
   "milliseconds": {
-    "numpy": 162.6,
-    "cpp_1_thread": 187.8,
-    "cpp_16_threads": 22.0
+    "numpy": 271.3,
+    "cpp_1_thread": 297.1,
+    "cpp_2_threads": 221.6
   }
 }

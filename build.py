@@ -24,6 +24,8 @@ def main() -> None:
     cmd = [*compiler(), "-std=c++17", "-O3", "-Wall", "-Wextra", "-shared"]
     if sys.platform != "win32":
         cmd += ["-fPIC", "-pthread", "-fvisibility=hidden"]
+    elif "ziglang" not in cmd:
+        cmd.append("-static")  # MinGW: include its runtime, which Python would not find
     cmd += [str(ROOT / "cpp" / "engine.cpp"), str(ROOT / "cpp" / "capi.cpp"), "-o", str(OUT)]
     subprocess.run(cmd, check=True)
     print("built", OUT.relative_to(ROOT))
