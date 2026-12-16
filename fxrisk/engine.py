@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-_FILE = Path(__file__).parent / {"win32": "engine.dll", "darwin": "engine.dylib"}.get(sys.platform, "engine.so")
+_FILE = Path(__file__).parent / {"win32": "fxcore.dll", "darwin": "libfxcore.dylib"}.get(sys.platform, "libfxcore.so")
 if not _FILE.exists():
     raise ImportError("The C++ engine is not compiled. Run: python build.py")
 _lib = ct.CDLL(str(_FILE))

@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "fxrisk" / {"win32": "engine.dll", "darwin": "engine.dylib"}.get(sys.platform, "engine.so")
+OUT = ROOT / "fxrisk" / {"win32": "fxcore.dll", "darwin": "libfxcore.dylib"}.get(sys.platform, "libfxcore.so")
 
 
 def compiler() -> list[str]:
