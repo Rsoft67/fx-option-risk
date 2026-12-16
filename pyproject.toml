@@ -1,0 +1,27 @@
+[project]
+name = "fx-option-risk"
+version = "0.1.0"
+description = "One-day risk of a currency book with options: C++ Monte Carlo engine and 24-year backtest"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0", "pandas>=2.3", "scipy>=1.14", "requests>=2.32"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.12", "matplotlib>=3.9"]
+compiler = ["ziglang>=0.13"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["fxrisk"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

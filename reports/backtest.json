@@ -1,0 +1,279 @@
+{
+  "first_day": "2003-01-02",
+  "last_day": "2026-12-16",
+  "days": 6136,
+  "paths_per_model_and_day": 20000,
+  "seconds": 25.8,
+  "models": {
+    "historical": {
+      "exceptions": 64,
+      "expected": 61.4,
+      "rate_pct": 1.04,
+      "kupiec_p": 0.7366,
+      "independence_p": 0.0334,
+      "average_var": 74974,
+      "es_ratio": 1.016,
+      "full_years_by_zone": {
+        "green": 18,
+        "yellow": 4,
+        "red": 1
+      }
+    },
+    "normal": {
+      "exceptions": 111,
+      "expected": 61.4,
+      "rate_pct": 1.81,
+      "kupiec_p": 0.0,
+      "independence_p": 0.9952,
+      "average_var": 61812,
+      "es_ratio": 1.138,
+      "full_years_by_zone": {
+        "green": 11,
+        "yellow": 12,
+        "red": 0
+      }
+    },
+    "student": {
+      "exceptions": 83,
+      "expected": 61.4,
+      "rate_pct": 1.35,
+      "kupiec_p": 0.0084,
+      "independence_p": 0.4488,
+      "average_var": 65499,
+      "es_ratio": 1.067,
+      "full_years_by_zone": {
+        "green": 18,
+        "yellow": 5,
+        "red": 0
+      }
+    },
+    "filtered": {
+      "exceptions": 51,
+      "expected": 61.4,
+      "rate_pct": 0.83,
+      "kupiec_p": 0.171,
+      "independence_p": 0.0758,
+      "average_var": 75454,
+      "es_ratio": 0.728,
+      "full_years_by_zone": {
+        "green": 22,
+        "yellow": 1,
+        "red": 0
+      }
+    }
+  },
+  "degrees_of_freedom": {
+    "2003": 10.0,
+    "2004": 10.8,
+    "2005": 11.1,
+    "2006": 11.4,
+    "2007": 11.7,
+    "2008": 11.7,
+    "2009": 11.3,
+    "2010": 11.5,
+    "2011": 11.4,
+    "2012": 10.9,
+    "2013": 10.7,
+    "2014": 10.4,
+    "2015": 10.2,
+    "2016": 9.7,
+    "2017": 9.5,
+    "2018": 9.5,
+    "2019": 9.7,
+    "2020": 9.6,
+    "2021": 9.5,
+    "2022": 9.6,
+    "2023": 9.5,
+    "2024": 9.5,
+    "2025": 9.4,
+    "2026": 9.3
+  },
+  "average_es_by_year": {
+    "2003": {
+      "historical": 89944,
+      "normal": 78457,
+      "student": 84386,
+      "filtered": 94919
+    },
+    "2004": {
+      "historical": 78837,
+      "normal": 63313,
+      "student": 67617,
+      "filtered": 73703
+    },
+    "2005": {
+      "historical": 70303,
+      "normal": 58934,
+      "student": 62809,
+      "filtered": 64303
+    },
+    "2006": {
+      "historical": 60765,
+      "normal": 48440,
+      "student": 51550,
+      "filtered": 58544
+    },
+    "2007": {
+      "historical": 57515,
+      "normal": 45234,
+      "student": 48131,
+      "filtered": 54243
+    },
+    "2008": {
+      "historical": 64617,
+      "normal": 86923,
+      "student": 92536,
+      "filtered": 98854
+    },
+    "2009": {
+      "historical": 117503,
+      "normal": 97406,
+      "student": 103994,
+      "filtered": 123850
+    },
+    "2010": {
+      "historical": 115645,
+      "normal": 79965,
+      "student": 85215,
+      "filtered": 91446
+    },
+    "2011": {
+      "historical": 76833,
+      "normal": 86808,
+      "student": 92741,
+      "filtered": 87930
+    },
+    "2012": {
+      "historical": 74862,
+      "normal": 69881,
+      "student": 74677,
+      "filtered": 67412
+    },
+    "2013": {
+      "historical": 77356,
+      "normal": 69823,
+      "student": 74772,
+      "filtered": 75170
+    },
+    "2014": {
+      "historical": 73563,
+      "normal": 53446,
+      "student": 57289,
+      "filtered": 59014
+    },
+    "2015": {
+      "historical": 104203,
+      "normal": 99784,
+      "student": 107843,
+      "filtered": 43803807
+    },
+    "2016": {
+      "historical": 133066,
+      "normal": 72293,
+      "student": 78084,
+      "filtered": 355789
+    },
+    "2017": {
+      "historical": 93103,
+      "normal": 60899,
+      "student": 65718,
+      "filtered": 81968
+    },
+    "2018": {
+      "historical": 66721,
+      "normal": 51375,
+      "student": 55435,
+      "filtered": 62669
+    },
+    "2019": {
+      "historical": 59805,
+      "normal": 43489,
+      "student": 46998,
+      "filtered": 53741
+    },
+    "2020": {
+      "historical": 66390,
+      "normal": 61143,
+      "student": 65942,
+      "filtered": 73944
+    },
+    "2021": {
+      "historical": 70861,
+      "normal": 42081,
+      "student": 45638,
+      "filtered": 54663
+    },
+    "2022": {
+      "historical": 56544,
+      "normal": 54659,
+      "student": 58967,
+      "filtered": 77083
+    },
+    "2023": {
+      "historical": 57420,
+      "normal": 48231,
+      "student": 52145,
+      "filtered": 56093
+    },
+    "2024": {
+      "historical": 51317,
+      "normal": 36596,
+      "student": 39572,
+      "filtered": 41875
+    },
+    "2025": {
+      "historical": 54542,
+      "normal": 45907,
+      "student": 49617,
+      "filtered": 57905
+    },
+    "2026": {
+      "historical": 58422,
+      "normal": 32790,
+      "student": 35426,
+      "filtered": 46427
+    }
+  },
+  "worst_days": [
+    {
+      "date": "2015-01-15",
+      "loss": 544061,
+      "var_historical": 61686,
+      "var_normal": 65305,
+      "var_student": 66757,
+      "var_filtered": 68622
+    },
+    {
+      "date": "2008-12-18",
+      "loss": 286177,
+      "var_historical": 85868,
+      "var_normal": 145612,
+      "var_student": 152020,
+      "var_filtered": 158692
+    },
+    {
+      "date": "2008-12-17",
+      "loss": 177020,
+      "var_historical": 79885,
+      "var_normal": 107017,
+      "var_student": 114184,
+      "var_filtered": 130965
+    },
+    {
+      "date": "2008-12-29",
+      "loss": 165529,
+      "var_historical": 87391,
+      "var_normal": 232973,
+      "var_student": 247891,
+      "var_filtered": 221252
+    },
+    {
+      "date": "2016-03-11",
+      "loss": 123793,
+      "var_historical": 104727,
+      "var_normal": 89289,
+      "var_student": 96997,
+      "var_filtered": 115899
+    }
+  ]
+}
