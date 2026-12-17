@@ -1,10 +1,21 @@
 # FX option risk
 
+[![tests](https://github.com/Rsoft67/fx-option-risk/actions/workflows/ci.yml/badge.svg)](https://github.com/Rsoft67/fx-option-risk/actions/workflows/ci.yml)
+
 How much can a currency book with options lose in one day? A C++17 engine simulates and reprices the book, Python
 calls it, and four risk models are compared with what really happened on 6,136 days, from 2 January 2003 to
 16 December 2026 (official rates of the European Central Bank).
 
 ![The 2008 crisis seen by two models](docs/crisis_2008.png)
+
+**In short**
+
+- **Problem**: a bank must announce how much it can lose in a day. Which method tells the truth?
+- **Result**: none of the four is safe. The method with almost the right number of bad days (64 against 61 expected)
+  failed again and again in autumn 2008.
+- **Skills shown**: market risk (value at risk, expected shortfall, backtesting), option pricing, Monte Carlo, C++17
+  called from Python, 20 tests on Linux and Windows.
+- **Weak point**: the book is invented, and the best model has a serious defect, explained below.
 
 ## Results
 
